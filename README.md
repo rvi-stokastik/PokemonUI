@@ -12,11 +12,7 @@ A modern Pokémon explorer application built with React, TypeScript, and Vite.
 ### Step 1: Installation
 
 1. Open your terminal/command prompt
-2. Navigate to the frontend directory:
-   ```bash
-   cd frontend
-   ```
-3. Install all dependencies:
+2. Install all dependencies:
    ```bash
    npm install
    ```
@@ -37,7 +33,7 @@ A modern Pokémon explorer application built with React, TypeScript, and Vite.
    ```
 2. Open your browser and visit:
    ```
-   http://localhost:3000
+   http://localhost:5173
    ```
 
 ### Step 4: Building for Production
